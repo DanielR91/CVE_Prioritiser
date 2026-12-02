@@ -24,7 +24,7 @@
     "cvss_version": "V3.1"
   },
   "CVE-2026-45498": {
-    "cvss": 7.5,
+    "cvss": 4.0,
     "cvss_version": "V3.1"
   },
   "CVE-2026-42897": {
@@ -7221,6 +7221,22 @@
   },
   "CVE-2026-136716": {
     "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-125160": {
+    "cvss": 5.3,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-61500": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-120705": {
+    "cvss": 8.6,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-129243": {
+    "cvss": 8.6,
     "cvss_version": "V3.1"
   }
 }
