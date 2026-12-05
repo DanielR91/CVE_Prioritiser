@@ -7242,5 +7242,17 @@
   "CVE-2026-87887": {
     "cvss": 7.5,
     "cvss_version": "V3.0"
+  },
+  "CVE-2026-139934": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-80325": {
+    "cvss": 9.9,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-80326": {
+    "cvss": 8.8,
+    "cvss_version": "V3.1"
   }
 }
