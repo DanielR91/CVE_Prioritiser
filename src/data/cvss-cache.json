@@ -7289,7 +7289,7 @@
   },
   "CVE-2026-105519": {
     "cvss": 8.1,
-    "cvss_version": "VV3_1"
+    "cvss_version": "V3.1"
   },
   "CVE-2026-23871": {
     "cvss": 3.5,
@@ -7298,5 +7298,9 @@
   "CVE-2026-52910": {
     "cvss": 7.8,
     "cvss_version": "VV3_1"
+  },
+  "CVE-2026-140097": {
+    "cvss": 9.1,
+    "cvss_version": "VV4_0"
   }
 }
