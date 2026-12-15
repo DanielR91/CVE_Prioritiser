@@ -7300,7 +7300,7 @@
     "cvss_version": "VV3_1"
   },
   "CVE-2026-140097": {
-    "cvss": 9.1,
-    "cvss_version": "V4.0"
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
   }
 }
