@@ -7302,5 +7302,13 @@
   "CVE-2026-140097": {
     "cvss": 9.8,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-142119": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-123903": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
   }
 }
