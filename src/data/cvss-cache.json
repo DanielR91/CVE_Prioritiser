@@ -7398,5 +7398,17 @@
   "CVE-2026-145705": {
     "cvss": 7.5,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-151754": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-154269": {
+    "cvss": 5.3,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-133146": {
+    "cvss": 9.5,
+    "cvss_version": "V4.0"
   }
 }
