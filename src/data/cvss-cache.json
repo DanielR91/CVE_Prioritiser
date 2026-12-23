@@ -7450,5 +7450,13 @@
   "CVE-2026-155112": {
     "cvss": 8.8,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-138442": {
+    "cvss": 10.0,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-145459": {
+    "cvss": 7.0,
+    "cvss_version": "V3.1"
   }
 }
