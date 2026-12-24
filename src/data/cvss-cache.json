@@ -7458,5 +7458,21 @@
   "CVE-2026-145459": {
     "cvss": 7.0,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-156442": {
+    "cvss": 8.1,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-156441": {
+    "cvss": 9.1,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-125615": {
+    "cvss": 9.8,
+    "cvss_version": "V3.0"
+  },
+  "CVE-2026-144980": {
+    "cvss": 7.5,
+    "cvss_version": "V3.0"
   }
 }
