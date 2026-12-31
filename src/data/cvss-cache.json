@@ -7498,5 +7498,37 @@
   "CVE-2020-15175": {
     "cvss": 9.1,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-107105": {
+    "cvss": 9.1,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-149566": {
+    "cvss": 7.2,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-13403": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-107101": {
+    "cvss": 10.0,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-94182": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-160616": {
+    "cvss": 6.5,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-160618": {
+    "cvss": 4.9,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-160619": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
   }
 }
