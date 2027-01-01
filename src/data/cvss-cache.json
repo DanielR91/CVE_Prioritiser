@@ -7530,5 +7530,13 @@
   "CVE-2026-160619": {
     "cvss": 9.8,
     "cvss_version": "V3.1"
+  },
+  "CVE-2026-160777": {
+    "cvss": 9.8,
+    "cvss_version": "V3.1"
+  },
+  "CVE-2026-149358": {
+    "cvss": 9.3,
+    "cvss_version": "V4.0"
   }
 }
